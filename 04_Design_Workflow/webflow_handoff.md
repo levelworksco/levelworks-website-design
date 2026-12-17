@@ -1,0 +1,3 @@
+# Webflow handoff
+
+For each page provide Figma frame URL, section order, approved components and variants, mapped Webflow components/classes (verified only), variables, CMS collection/fields when relevant, responsive behavior, interactions, content/asset notes and exceptions. Use existing components, classes, variables and flex/grid structure whenever possible. Avoid unnecessary custom CSS/JS and disclose any required new implementation. The design agent does not publish or edit production by default. Verify browser accessibility, responsive layouts, actual content and performance before launch.

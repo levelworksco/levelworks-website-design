@@ -1,0 +1,3 @@
+# Figma operating instructions
+
+Use the supported remote Figma MCP connection for read/write where available: https://help.figma.com/hc/en-us/articles/39888612464151-Claude-and-Figma-Set-up-the-MCP-server . Verify tool capabilities, authenticated file access, and edit permissions before starting. Read context, inspect component sets/variables and target frames, then write draft designs using native Figma objects. Avoid flattened screenshots as design output. Keep shared masters and approved pages unchanged. Use native instances, Auto Layout, styles, variables, semantic names, and editable text. Verify fonts, layout, overflow and component bindings after creation. Report actual frame link, work done, blockers and pending validation.

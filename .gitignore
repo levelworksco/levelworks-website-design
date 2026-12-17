@@ -1,0 +1,12 @@
+# Never commit credentials or local design exports by default
+.env
+.env.*
+*.pem
+*.key
+*.fig
+*.woff
+*.woff2
+*.ttf
+*.otf
+.DS_Store
+Thumbs.db

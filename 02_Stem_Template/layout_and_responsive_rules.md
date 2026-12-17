@@ -1,0 +1,3 @@
+# Layout and responsive rules
+
+Start with the adapted Levelworks section/container structure. Use existing grid, max-width, spacing and text styles. Check actual Figma and Webflow breakpoints and how nav, cards, media, forms and tables reflow. Prefer Auto Layout with fill/hug sizing and sensible max widths, not absolute positioning. If actual values are unknown, use provisional preview sizes (e.g. 1440 desktop and 390 mobile) only for draft exploration; these are not project breakpoints. Document tablet behavior and mobile ordering. Avoid horizontal overflow, clipped content or fixed heights that break with real text.
