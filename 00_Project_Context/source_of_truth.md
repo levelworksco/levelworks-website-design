@@ -2,7 +2,7 @@
 
 | Domain | Authority | Status |
 |---|---|---|
-| Brand identity | Approved agency `brand_guidelines.md` and approved web-specific overrides | Not supplied |
+| Brand identity | Approved agency `brand_guidelines.md` and approved web-specific overrides | Website-specific draft supplied; approval pending |
 | Tokens/components | Levelworks approved Figma library and current Webflow project | Access/IDs TBD |
 | Existing page patterns | Live Levelworks website and approved Figma pages | Public website available; private files unverified |
 | Additional layouts | Purchased Stem Figma/Webflow template; public demo | Public reference available |

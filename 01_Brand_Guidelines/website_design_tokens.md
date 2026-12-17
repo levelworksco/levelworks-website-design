@@ -1,6 +1,6 @@
 # Website design tokens
 
-Status: inventory to complete from approved Levelworks Figma and Webflow. Do not treat TBD as a value.
+Status: inventory to complete from approved Levelworks Figma and Webflow. The supplied draft `brand_guidelines.md` records colour and desktop typography values for review; do not treat them as production-approved or independently verified. Do not treat TBD as a value.
 
 | Category | Token or role | Figma variable/style | Webflow variable/class | Value | Status |
 |---|---|---|---|---|---|
